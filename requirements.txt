@@ -1,0 +1,6 @@
+duckdb>=0.10
+pandas>=2.0
+pyarrow
+matplotlib
+jupyter
+nbconvert
